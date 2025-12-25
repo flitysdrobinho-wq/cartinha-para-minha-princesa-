@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap');
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e3c72, #0f2027);
+  font-family: 'Playfair Display', serif;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* BOTÃO */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#surpresaBtn {
+  padding: 20px 40px;
+  font-size: 22px;
+  border: none;
+  border-radius: 40px;
+  background: #f6c453;
+  color: #3b2f1c;
+  cursor: pointer;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 60px 10%;
+}
+
+.oculto {
+  display: none;
+}
+
+.texto {
+  font-size: 22px;
+  line-height: 1.8;
+  margin-bottom: 60px;
+}
+
+/* DATAS */
+.datas {
+  margin-top: 60px;
+  padding: 40px;
+  border-radius: 30px;
+  background: rgba(255, 215, 0, 0.12);
+  text-align: center;
+}
+
+.datas h2 {
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #ffd966;
+}
+
+.datas span {
+  font-size: 26px;
+  color: #ffeb99;
+}
+
+/* GIRASSÓIS */
+.girassois span {
+  position: fixed;
+  font-size: 50px;
+  animation: subir 15s linear infinite;
+}
+
+@keyframes subir {
+  from { top: 110%; opacity: 0; }
+  to { top: -10%; opacity: 1; }
+}
